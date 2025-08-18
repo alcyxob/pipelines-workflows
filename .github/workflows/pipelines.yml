@@ -76,7 +76,7 @@ jobs:
 
       - name: Checkout Pipelines Actions
         id: checkout_actions
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pipelines-actions
           repository: gruntwork-io/pipelines-actions
@@ -100,7 +100,7 @@ jobs:
 
 
       - name: Check out repo code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -169,7 +169,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pipelines-actions
           repository: gruntwork-io/pipelines-actions
@@ -177,7 +177,7 @@ jobs:
           token: ${{ steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: infra-live-repo
           fetch-depth: 0

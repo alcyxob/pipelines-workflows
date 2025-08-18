@@ -93,7 +93,7 @@ jobs:
 
       - name: Checkout Pipelines Actions
         id: checkout_actions
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pipelines-actions
           repository: gruntwork-io/pipelines-actions
@@ -116,7 +116,7 @@ jobs:
           gh pr comment $pull_number -b "$msg" -R $GITHUB_ORG || true # || true incase this fails on a non-PR run
 
       - name: Check out repo code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -188,7 +188,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pipelines-actions
           repository: gruntwork-io/pipelines-actions
@@ -196,7 +196,7 @@ jobs:
           token: ${{ steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -240,7 +240,7 @@ jobs:
           gruntwork_context: ${{ toJson(steps.gruntwork_context.outputs) }}
 
       - name: Checkout ACME's Custom Pipelines Actions
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
             path: pipelines-actions-customizations
             repository: acme-org/pipelines-actions-customizations
@@ -387,7 +387,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pipelines-actions
           repository: gruntwork-io/pipelines-actions
@@ -395,7 +395,7 @@ jobs:
           token: ${{ steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -510,7 +510,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: pipelines-actions
           repository: gruntwork-io/pipelines-actions
@@ -518,7 +518,7 @@ jobs:
           token: ${{ steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: infra-live-repo
           fetch-depth: 0
